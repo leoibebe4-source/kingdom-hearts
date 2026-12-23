@@ -1,0 +1,22 @@
+body { background-color: #fff8e7; text-align: center; }
+h1 { color: darkred; }
+h2 { color: green; }
+button {
+  background-color: darkred;
+  color: white;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 8px;
+}
+#message {color: darkgoldenrod;}
+ul{list-style:none;
+  padding:0;
+  }
+a {
+  display: inline-block;
+  background-color: green;
+  color: white;
+  padding: 14px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+}
